@@ -1,6 +1,3 @@
-# BookstoreExampleUI
+The content here has been adapted into the *Tutorial* section of this project's GitHub Pages site:  
+[BookstoreExampleUI](https://mchaitanya.github.io/BookstoreExampleUI/)
 
-This project serves to illustrate some key features of a typical Angular app. It also uses the Bootstrap framework to jazz up the UI. 
-
-This wiki contains some introductory material on these topics: 
- - [[Angular | Angular]]
